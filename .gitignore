@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Build artifacts
+dist/
+build/
+*.tsbuildinfo
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Logs and local agent state
+*.log
+.omx/
+.superpowers/
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
